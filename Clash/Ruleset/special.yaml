@@ -30,10 +30,6 @@ payload:
 
   # mail
   - DOMAIN-SUFFIX,workspace.org
-  - DOMAIN-SUFFIX,gmail.com
-  - DOMAIN,mail.tshtxyd.uk
-  - DOMAIN,mail.tshtxwd.uk
-  - DOMAIN,mail.altong.org
   - DOMAIN,mail.tonnao.com
   - DOMAIN,mail.tonnap.com
 
@@ -43,5 +39,5 @@ payload:
   # lazycat
   - DOMAIN-SUFFIX,lazycat.wiki
 
-  - DOMAIN-SUFFIX,tonnap.com
+  - DOMAIN,ag.tonnap.com
   - DOMAIN-SUFFIX,tshtxwd.uk
