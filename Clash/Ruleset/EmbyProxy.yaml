@@ -1,6 +1,4 @@
 payload:
-  # polo
-  - DOMAIN-SUFFIX,poloemby.xyz
   # 卷毛鼠
   - DOMAIN-SUFFIX,jmsuper.com
   # 纸片人
@@ -11,8 +9,6 @@ payload:
   - DOMAIN-SUFFIX,xmsl.org
   - DOMAIN-SUFFIX,emby.moe
   - DOMAIN-SUFFIX,xxlb.net
-  # CC
-  - DOMAIN-SUFFIX,carryz.net
   # jingzhe
   - DOMAIN-SUFFIX,jingzhe.pro
   # nebula
