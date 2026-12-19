@@ -550,6 +550,7 @@ payload:
   - DOMAIN-SUFFIX,businessinsider.com
   - DOMAIN-SUFFIX,businesstoday.com.tw
   - DOMAIN-SUFFIX,busu.org
+  - DOMAIN-SUFFIX,buygpt.pro
   - DOMAIN-SUFFIX,buzzorange.com
   - DOMAIN-SUFFIX,buzzsprout.com
   - DOMAIN-SUFFIX,bvpn.com
@@ -795,6 +796,7 @@ payload:
   - DOMAIN-SUFFIX,codeskulptor.org
   - DOMAIN-SUFFIX,cofacts.tw
   - DOMAIN-SUFFIX,coffeemanga.to
+  - DOMAIN-SUFFIX,cohere.com
   - DOMAIN-SUFFIX,coinbase.com
   - DOMAIN-SUFFIX,coinbene.com
   - DOMAIN-SUFFIX,coinex.com
@@ -1079,6 +1081,7 @@ payload:
   - DOMAIN-SUFFIX,eevpn.com
   - DOMAIN-SUFFIX,efksoft.com
   - DOMAIN-SUFFIX,efukt.com
+  - DOMAIN-SUFFIX,ehgt.org
   - DOMAIN-SUFFIX,eic-av.com
   - DOMAIN-SUFFIX,eireinikotaerukai.com
   - DOMAIN-SUFFIX,eksisozluk.com
@@ -2096,6 +2099,7 @@ payload:
   - DOMAIN-SUFFIX,itemfix.com
   - DOMAIN-SUFFIX,itiger.com
   - DOMAIN-SUFFIX,itigerup.com
+  - DOMAIN-SUFFIX,itsacg.com
   - DOMAIN-SUFFIX,itshidden.com
   - DOMAIN-SUFFIX,itweet.net
   - DOMAIN-SUFFIX,iuhrdf.org
@@ -2512,6 +2516,7 @@ payload:
   - DOMAIN-SUFFIX,mobatek.net
   - DOMAIN-SUFFIX,mobile01.com
   - DOMAIN-SUFFIX,mobileways.de
+  - DOMAIN-SUFFIX,mobilism.org
   - DOMAIN-SUFFIX,moby.to
   - DOMAIN-SUFFIX,mod.io
   - DOMAIN-SUFFIX,modernchinastudies.org
@@ -2665,6 +2670,7 @@ payload:
   - DOMAIN-SUFFIX,nfscofficial.com
   - DOMAIN-SUFFIX,nftstorage.link
   - DOMAIN-SUFFIX,nga.mil
+  - DOMAIN-SUFFIX,nhentai.com
   - DOMAIN-SUFFIX,nhentai.net
   - DOMAIN-SUFFIX,nic.cz.cc
   - DOMAIN-SUFFIX,nic.gov
