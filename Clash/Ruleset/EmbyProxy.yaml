@@ -9,6 +9,7 @@ payload:
   - DOMAIN-SUFFIX,xmsl.org
   - DOMAIN-SUFFIX,emby.moe
   - DOMAIN-SUFFIX,xxlb.net
+  - DOMAIN-SUFFIX,loseremby.org
   # jingzhe
   - DOMAIN-SUFFIX,jingzhe.pro
   # nebula
@@ -28,3 +29,8 @@ payload:
   - DOMAIN-SUFFIX,emby.wtf
   # UHD
   - DOMAIN-SUFFIX,uhdnow.com
+  # 墨云阁
+  - DOMAIN-SUFFIX,mobaiemby.site
+  # lily
+  - DOMAIN-SUFFIX,lilyemby.com
+  - DOMAIN-SUFFIX,lilyemby.cc
