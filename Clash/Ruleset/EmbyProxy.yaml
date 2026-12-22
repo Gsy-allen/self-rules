@@ -34,6 +34,7 @@ payload:
   # lily
   - DOMAIN-SUFFIX,lilyemby.com
   - DOMAIN-SUFFIX,lilyemby.cc
+  - DOMAIN-SUFFIX,lilyemby.app
   # 非越
   - DOMAIN-SUFFIX,sfcj.org
   - DOMAIN-SUFFIX,emby.pro
