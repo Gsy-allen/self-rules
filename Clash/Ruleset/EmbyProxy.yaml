@@ -38,3 +38,5 @@ payload:
   # 非越
   - DOMAIN-SUFFIX,sfcj.org
   - DOMAIN-SUFFIX,emby.pro
+  # 予初
+  - DOMAIN-SUFFIX,yuchu.tv
